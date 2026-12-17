@@ -10,3 +10,4 @@ compounding stake capped at 90bps of real reserve, layered
 exits, and a hard 28% drawdown brake under the 50% guardrail.
 Calibration +2.112 SOL, double fees +1.125 SOL, drawdown
 14.0%. Temporary rank may drop; robustness is the objective.
+Guardrail probes keep round trips above the minimum.
